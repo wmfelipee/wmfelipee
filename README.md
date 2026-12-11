@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm [Your Name]! 👋
+# Hi, I'm Felipe! 
 
 **Computer Engineering Student at UFRGS**
 
@@ -14,8 +14,7 @@
 
 ---
 
-## 💻 About me
-
+##  About me
 I am a Computer Engineering student at the **Federal University of Rio Grande do Sul (UFRGS)**, interested in technology and software development.
 
 Currently, I am building my foundation in programming and exploring different areas of computing, aiming to learn through hands-on projects and new challenges.
@@ -24,7 +23,7 @@ I believe in continuous learning and the importance of turning knowledge into so
 
 ---
 
-## 🛠️ Technologies & tools
+##  Technologies & tools
 
 <div align="left">
 
@@ -34,26 +33,15 @@ I believe in continuous learning and the importance of turning knowledge into so
 
 ---
 
-## 📚 Currently studying
+##  Currently studying
 
+- AI
 - Web Development.
 - Programming Logic.
 - Computing Fundamentals.
 - New development technologies and tools.
 
 ---
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-
-</div>
-
-<br/>
 
 <div align="center">
 
